@@ -58,7 +58,7 @@ I am a **Junior AI Engineer** specializing in the design, development, and deplo
 <br>
 <ul>
   <li><b>Tasks:</b> Object Detection & Instance Segmentation, Image Classification, Real-Time Inference</li>
-  <li><b>Architectures & Tools:</b> YOLO (v1-v8), ResNet, Vision Transformers (ViT), OpenCV, Mediapipe</li>
+  <li><b>Architectures & Tools:</b> YOLO26, ResNet, Vision Transformers (ViT), OpenCV, Mediapipe</li>
   <li><b>Data:</b> Data Annotation & Preprocessing</li>
 </ul>
 </details>
