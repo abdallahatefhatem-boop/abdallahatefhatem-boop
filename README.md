@@ -28,6 +28,19 @@ I am a **Junior AI Engineer** specializing in the design, development, and deplo
 
 ---
 
+### 🚀 Featured Projects
+
+| Project | Domain & Highlights | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **TripMate AI** | Autonomous multi-agent travel planner integrating 3 MCP servers with persistent PostgreSQL checkpointing & 100% CI/CD pass rate | `LangGraph` · `MCP` · `PostgreSQL` · `Docker` · `CI/CD` | [GitHub](https://github.com/abdallahatefhatem-boop/TripMate-AI-Using-MCP) |
+| **MechMind Agent** | Multi-agent engineering assistant routing queries to 35+ deterministic physics tools with Pydantic validation, 99.2% precision & <350ms latency | `LangGraph` · `FastAPI` · `OpenTelemetry` · `Docker` | [GitHub](https://github.com/abdallahatefhatem-boop/mechmind-agent) |
+| **Multi-Agent Research System** | 4-agent collaborative pipeline (Search → Read → Write → Critique) cutting unverified claims by 45%, tracked with MLflow & DagsHub | `LangChain` · `MLflow` · `DagsHub` · `FastAPI` | [GitHub](https://github.com/abdallahatefhatem-boop/LangChain-Multi-Agent-Research-System) |
+| **US Visa Approval MLOps** | End-to-end OOP MLOps pipeline with Evidently AI drift detection (`p < 0.05`), automated retraining triggers & 86.4% F1-score at <45ms latency | `Evidently AI` · `FastAPI` · `Docker` · `AWS S3` | [GitHub](https://github.com/abdallahatefhatem-boop/MLOPs-Production-Ready-Machine-Learning-Project) |
+| **Knee-Vision-AI** | Deep CNN for 5-grade Knee Osteoarthritis X-ray classification (91.8% accuracy, 0.89 Macro F1, <80ms/scan) | `TensorFlow` · `FastAPI` · `OpenCV` · `Docker` | [GitHub](https://github.com/abdallahatefhatem-boop/Knee-Vision-AI) · [Live Demo](https://huggingface.co/spaces/abdullah-ml/Knee-Vision-AI) |
+| **Road-Safety.AI** | Real-time traffic monitoring system detecting accidents, potholes & violations with a Next.js dashboard | `YOLO` · `FastAPI` · `Next.js` · `TypeScript` | [GitHub](https://github.com/abdallahatefhatem-boop/safe_road) |
+
+---
+
 ### 🛠️ Core Technical Skills
 
 <details>
